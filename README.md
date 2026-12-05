@@ -16,6 +16,7 @@
 
 ## 🪪 Credentials
 - 정보처리기사
+- 리눅스마스터1급
 - SQLD
 
 ## 🧑🏻‍💻 Skills
